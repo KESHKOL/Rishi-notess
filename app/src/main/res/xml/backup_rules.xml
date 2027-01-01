@@ -1,4 +1,0 @@
-<full-backup-content>
-    <exclude domain="sharedpref" path="neetos_reminders.xml" />
-    <exclude domain="sharedpref" path="neetos_secret.xml" />
-</full-backup-content>

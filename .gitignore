@@ -1,8 +1,0 @@
-.gradle/
-.idea/
-local.properties
-**/build/
-**/.env
-app/debug.p12
-*.jks
-*.keystore
